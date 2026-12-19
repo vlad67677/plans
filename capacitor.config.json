@@ -1,0 +1,11 @@
+{
+  "appId": "com.myplans.app",
+  "appName": "Мои планы",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_plans",
+      "iconColor": "#2C6E5C"
+    }
+  }
+}
